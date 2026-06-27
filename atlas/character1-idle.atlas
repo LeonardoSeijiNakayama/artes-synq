@@ -1,0 +1,9 @@
+character1-idle.png
+size:128,64
+repeat:none
+homem_idle
+index:1
+bounds:2,2,48,48
+homem_idle
+index:2
+bounds:52,2,48,48

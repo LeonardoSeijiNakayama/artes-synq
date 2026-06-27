@@ -1,0 +1,9 @@
+character2-idle.png
+size:128,64
+repeat:none
+mulher_idle
+index:2
+bounds:2,2,48,48
+mulher_idle
+index:1
+bounds:52,2,48,48

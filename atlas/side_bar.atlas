@@ -1,0 +1,15 @@
+side_bar.png
+size:2048,2048
+repeat:none
+bar_down
+bounds:36,1108,928,32
+bar_down_big
+bounds:2,1210,1235,32
+bar_up
+bounds:36,1142,928,32
+bar_up_big
+bounds:2,1176,1235,32
+bar_vertical
+bounds:36,242,32,864
+bar_vertical_big
+bounds:2,2,32,1172

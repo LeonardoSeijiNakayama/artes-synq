@@ -1,0 +1,15 @@
+button.png
+size:512,512
+repeat:none
+button_hover
+bounds:2,2,320,128
+button_pressed
+bounds:2,262,320,128
+button_up
+bounds:2,132,320,128
+small_button_hover
+bounds:324,132,144,128
+small_button_pressed
+bounds:324,262,144,128
+small_button_up
+bounds:324,2,144,128

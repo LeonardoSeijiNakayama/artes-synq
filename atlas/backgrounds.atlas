@@ -1,0 +1,7 @@
+backgrounds.png
+size:2048,2048
+repeat:none
+background
+bounds:2,2,860,800
+background_big
+bounds:2,804,1152,1152

@@ -1,0 +1,9 @@
+ground.png
+size:2048,512
+repeat:none
+block
+bounds:2,2,304,208
+ground
+bounds:2,212,864,208
+tower
+bounds:868,100,160,320

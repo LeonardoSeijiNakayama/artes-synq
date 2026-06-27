@@ -1,0 +1,7 @@
+slider.png
+size:256,64
+repeat:none
+knob
+bounds:2,2,30,30
+trilha
+bounds:2,34,128,12

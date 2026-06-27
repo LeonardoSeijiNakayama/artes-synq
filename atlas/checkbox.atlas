@@ -1,0 +1,11 @@
+checkbox.png
+size:128,32
+repeat:none
+checkbox_checked
+bounds:2,2,28,28
+checkbox_checked_hover
+bounds:62,2,28,28
+checkbox_unchecked
+bounds:32,2,28,28
+checkbox_unchecked_hover
+bounds:92,2,28,28

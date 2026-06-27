@@ -1,0 +1,15 @@
+platforms.png
+size:256,256
+repeat:none
+big-platform
+bounds:2,230,128,24
+big-platform-vertical
+bounds:2,100,24,128
+normal-platform
+bounds:132,230,96,24
+normal-platform-vertical
+bounds:2,2,24,96
+small-platform
+bounds:28,204,64,24
+small-platform-vertical
+bounds:230,190,24,64
